@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #f4f4f5;
+}
+
+body>div {
+    margin: auto;
+}
+
+#toast-container {
+    position: fixed;
+    top: 32px;
+    right: 32px;
+
+}
+
+@keyframes slideInLeft {
+    from {
+        transform: translateX(calc(100% + 32px));
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideOutRight {
+    to {
+        transform: translateX(0);
+        opacity: 0;
+    }
+}
+
+.toast {
+    width: 500px;
+    transform: translateX(calc(100% + 32px));
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    margin-bottom: 10px;
+    background-color: #fff;
+    border-radius: 2px;
+    border-left: 4px solid;
+    box-shadow: 0px 5px 8px rgba(0, 0, 0, 0.08);
+    transition: all linear 1s;
+}
+
+.toast__body {
+    flex-grow: 1;
+}
+
+/* ============Icon=============== */
+.toast__icon,
+.toast__close {
+    padding: 0 16px;
+    font-size: 20px;
+}
+
+.toast__icon--success {
+    color: green;
+}
+
+.toast__icon--info{
+    color: #EF870A;
+}
+
+.toast__icon--error{
+    color: #E12E2E;
+}
+/* =============================== */
+.toast__close {
+    color: rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    font-weight: 900;
+}
+
+.toast__close:hover {
+    color: rgba(0, 0, 0, 0.2);
+}
+
+.toast--success {
+    border-color: green;
+}
+
+.toast--warning {
+    border-color: yellow;
+}
+
+.toast--error {
+    border-color: red;
+}
+
+.toast--info {
+    border-color: #EF870A;
+}
+
+
+
+
+/* -----------Button--------- */
+#btn-container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.btn {
+    width: calc(50% - 10px);
+    display: inline-block;
+    text-decoration: none;
+    background-color: transparent;
+    color: #fff;
+    border: none;
+    outline: none;
+    padding: 5px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+    min-width: 120px;
+    text-align: center;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.8);
+    margin: 5px;
+    z-index: 99999;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+.btn--success {
+    background-color: #86D058;
+}
+
+.btn--error {
+    background-color: #E12E2E;
+
+}
+
+.btn--info {
+    background-color: #EF870A;
+    /* width: 100%; */
+}
+
+.click:active {
+    width: 198px;
+}
